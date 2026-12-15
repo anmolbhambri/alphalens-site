@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — AlphaLens</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      background: #070b14;
+      color: #f8fafc;
+      line-height: 1.7;
+    }
+    header {
+      border-bottom: 1px solid #1e293b;
+      padding: 18px 32px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #0f172a;
+    }
+    a { color: #38bdf8; }
+    main {
+      max-width: 860px;
+      margin: 40px auto;
+      padding: 32px;
+      background: #0f172a;
+      border: 1px solid #1e293b;
+      border-radius: 16px;
+    }
+    h1, h2 { color: #f8fafc; }
+    h2 { margin-top: 28px; color: #38bdf8; font-size: 1.2rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <strong>ALPHALENS</strong>
+    <nav>
+      <a href="index.html">Home</a> &nbsp;|&nbsp;
+      <a href="privacy.html">Privacy Policy</a> &nbsp;|&nbsp;
+      <a href="terms.html">Terms of Service</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Privacy Policy for AlphaLens</h1>
+    <p><em>Effective Date: December 15, 2026</em></p>
+
+    <h2>1. Use of YouTube API Services &amp; Google Privacy Policy</h2>
+    <p>
+      AlphaLens uses <strong>YouTube API Services</strong> (specifically the YouTube Data API v3, YouTube Analytics API,
+      and YouTube Reporting API) to manage and analyze the creator's own YouTube channel
+      (<code>UCKsvMBthsRGTSHrUcBza7Gg</code>). By using AlphaLens, you acknowledge that Google's data practices are
+      governed by the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>
+      (also accessible at <a href="https://www.google.com/policies/privacy" target="_blank" rel="noopener">https://www.google.com/policies/privacy</a>)
+      and the <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener">YouTube Terms of Service</a>.
+    </p>
+
+    <h2>2. Information Accessed and Stored</h2>
+    <p>
+      AlphaLens is an internal, single-owner creator workstation tool and is not offered to the general public.
+      With explicit OAuth 2.0 authorization from the channel owner, the application accesses only:
+    </p>
+    <ul>
+      <li>Channel identity, playlists, captions, thumbnails, and video upload/status endpoints for the owner's channel.</li>
+      <li>Aggregate, non-personally-identifiable channel performance metrics (<code>channel==MINE</code>) such as views, retention percentages, country breakdowns, and thumbnail CTR reports.</li>
+    </ul>
+    <p>
+      AlphaLens does <strong>not</strong> collect, store, or process personal data of third-party YouTube viewers or external users.
+      OAuth tokens and local aggregate analytics logs are stored solely on the owner's local machine and are never sold,
+      shared, or transferred to advertising brokers or unauthorized third parties.
+    </p>
+
+    <h2>3. Data Retention, Deletion &amp; Revoking Access</h2>
+    <p>
+      Authorized API data and OAuth tokens are retained locally only as long as needed for channel operations.
+      You may revoke AlphaLens's access to your YouTube and Google data at any time through the
+      <a href="https://security.google.com/settings/security/permissions" target="_blank" rel="noopener">Google Security Settings Permissions Page</a>.
+      Upon revocation or deletion request, all local OAuth tokens (<code>youtube_token.json</code>) and stored analytics
+      records in the local SQLite database are permanently deleted within 24 hours (and automatically purged on revocation).
+    </p>
+
+    <h2>4. Cookies and Tracking</h2>
+    <p>
+      This static informational website does not use third-party advertising trackers or sell visitor information.
+    </p>
+
+    <h2>5. Contact Information</h2>
+    <p>
+      For privacy questions or data deletion requests, contact the AlphaLens channel owner at
+      <a href="mailto:anmolbhambri2001@gmail.com">anmolbhambri2001@gmail.com</a>.
+    </p>
+  </main>
+</body>
+</html>

@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AlphaLens — YouTube Channel Studio &amp; API Integration</title>
+  <style>
+    :root {
+      --bg: #070b14;
+      --card: #0f172a;
+      --border: #1e293b;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --yt: #ff0033;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding: 18px 32px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 16px;
+      background: rgba(15, 23, 42, 0.9);
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-weight: 800;
+      font-size: 1.25rem;
+      letter-spacing: 0.5px;
+    }
+    .yt-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #18181b;
+      border: 1px solid #3f3f46;
+      border-radius: 999px;
+      padding: 6px 14px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: #ffffff;
+    }
+    .yt-play {
+      display: inline-block;
+      width: 20px;
+      height: 14px;
+      background: var(--yt);
+      border-radius: 4px;
+      position: relative;
+    }
+    .yt-play::after {
+      content: "";
+      position: absolute;
+      left: 7px;
+      top: 3px;
+      border-style: solid;
+      border-width: 4px 0 4px 7px;
+      border-color: transparent transparent transparent #ffffff;
+    }
+    nav { display: flex; gap: 22px; align-items: center; }
+    nav a { color: var(--accent); text-decoration: none; font-weight: 600; }
+    nav a:hover { text-decoration: underline; }
+    main { max-width: 960px; margin: 48px auto; padding: 0 24px; }
+    .hero {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 36px;
+      margin-bottom: 28px;
+    }
+    h1 { margin-top: 0; font-size: 2.1rem; line-height: 1.2; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+      margin-bottom: 28px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px;
+    }
+    .card h2 { margin-top: 0; font-size: 1.15rem; color: var(--accent); }
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 28px 32px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+    footer a { color: var(--accent); text-decoration: none; margin: 0 12px; }
+    footer a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <span>ALPHALENS</span>
+      <span class="yt-badge" aria-label="Powered by YouTube API Services">
+        <span class="yt-play"></span>
+        Uses YouTube API Services
+      </span>
+    </div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Service</a>
+      <a href="https://www.youtube.com/channel/UCKsvMBthsRGTSHrUcBza7Gg" target="_blank" rel="noopener">YouTube Channel</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>AlphaLens — Internal YouTube Channel Studio &amp; Analytics Tool</h1>
+      <p>
+        <strong>AlphaLens</strong> ("Surprising, true things most people missed.") is an internal creator
+        production and publishing workstation built exclusively for the owner of the
+        <strong>AlphaLens YouTube Channel</strong> (<code>UCKsvMBthsRGTSHrUcBza7Gg</code>).
+      </p>
+      <p>
+        The application uses <strong>YouTube API Services</strong> (YouTube Data API v3, YouTube Analytics API,
+        and YouTube Reporting API) strictly via single-owner Google OAuth 2.0 to upload creator-approved
+        educational videos, attach metadata and synthetic-media disclosures, and review private channel retention analytics.
+      </p>
+      <p>
+        <a href="privacy.html" style="color: #38bdf8; font-weight: 700;">Read our Privacy Policy &rarr;</a>
+        &nbsp;&nbsp;|&nbsp;&nbsp;
+        <a href="terms.html" style="color: #38bdf8; font-weight: 700;">Read our Terms of Service &rarr;</a>
+      </p>
+    </section>
+
+    <div class="grid">
+      <div class="card">
+        <h2>1. Primary-Source Research</h2>
+        <p>Every video topic is grounded in primary government, scientific, or institutional datasets with source URLs stored and cited in the video description.</p>
+      </div>
+      <div class="card">
+        <h2>2. Human-in-the-Loop Approval</h2>
+        <p>All produced videos undergo automated fact/policy auditing and explicit creator approval prior to YouTube Data API v3 upload.</p>
+      </div>
+      <div class="card">
+        <h2>3. Transparent API &amp; Data Use</h2>
+        <p>No third-party user data is collected or resold. OAuth credentials and channel analytics remain solely on the channel owner's workstation.</p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>
+      AlphaLens uses <strong>YouTube API Services</strong>.
+      <a href="privacy.html">Privacy Policy</a> |
+      <a href="terms.html">Terms of Service</a> |
+      <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener">YouTube Terms of Service</a> |
+      <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>
+    </p>
+    <p>Contact: <a href="mailto:anmolbhambri2001@gmail.com">anmolbhambri2001@gmail.com</a></p>
+  </footer>
+</body>
+</html>
